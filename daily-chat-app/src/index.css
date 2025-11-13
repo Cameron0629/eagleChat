@@ -1,0 +1,76 @@
+/* src/index.css */
+
+/* Tailwind base imports */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Merriweather from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap');
+
+/* Global body styling */
+body {
+  @apply bg-gray-50 text-gray-800 min-h-screen flex flex-col;
+  font-family: 'Merriweather', Georgia, 'Times New Roman', serif;
+}
+
+/* Headings styling */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Merriweather', Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  color: #8C1D40; /* Boston College maroon */
+}
+
+/* Links styling */
+a {
+  color: #FFC72C; /* Boston College gold */
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #8C1D40; /* maroon hover */
+}
+
+/* Inputs and textareas */
+input, textarea {
+  @apply border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-[#8C1D40];
+  font-family: 'Merriweather', Georgia, 'Times New Roman', serif;
+}
+
+/* Buttons */
+
+/* Maroon button */
+.btn-maroon {
+  @apply px-4 py-2 rounded text-white font-semibold transition-colors;
+  background-color: #8C1D40;
+  font-family: 'Merriweather', Georgia, 'Times New Roman', serif;
+}
+
+.btn-maroon:hover {
+  background-color: #FFC72C;
+  color: #8C1D40;
+}
+
+/* Gold button */
+.btn-gold {
+  @apply px-4 py-2 rounded text-gray-800 font-semibold transition-colors;
+  background-color: #FFC72C;
+  font-family: 'Merriweather', Georgia, 'Times New Roman', serif;
+}
+
+.btn-gold:hover {
+  background-color: #8C1D40;
+  color: #FFC72C;
+}
+
+/* Footer styling */
+/* Footer styling */
+.footer {
+  @apply fixed bottom-0 left-0 p-3 flex items-center gap-2 shadow-md bg-gray-50;
+  font-family: 'Merriweather', Georgia, 'Times New Roman', serif !important;
+  color: #8C1D40; /* Boston College maroon */
+  font-weight: 700; /* bold */
+  font-size: 1rem; /* text-lg equivalent */
+}
+
